@@ -1,7 +1,7 @@
 ## Index
 * [Notes](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Notes)
 * [How To Interpret](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#How-To-Interpret)
-### Commands
+### Commands:
 * [Abbrev](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev)
 * [AnnounceWR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR)
 * [Commands](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Commands)
