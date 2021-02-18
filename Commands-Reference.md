@@ -43,7 +43,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 ***
 # Commands
 
-#Abbrev
+# Abbrev
 > The `Abbrev` command allows communities to create custom abbreviations for their games, levels, categories or variables. This abbreviation can be used in any command referencing these games, levels, categories or variables.
 
 ### Usage
