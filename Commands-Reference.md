@@ -80,11 +80,11 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 
 
 
-> ***
+***
 
 
 
-## AnnounceWR
+# AnnounceWR
 > The `AnnounceWR` command will allow communities to setup automatic world record announcements when a new world record has been verified.
 
 ### Usage
