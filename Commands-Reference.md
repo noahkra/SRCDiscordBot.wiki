@@ -1,5 +1,5 @@
 ## Index
-* [Notes](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Notes)
+* [Notes](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#notes)
 * [How To Interpret](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#How-To-Interpret)
 * ### Commands
 * [Abbrev](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev)
