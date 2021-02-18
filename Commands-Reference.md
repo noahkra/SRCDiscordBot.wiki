@@ -123,3 +123,19 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 
 
 
+# Commands
+> The `Commands` command, as confusing as it sounds, only posts a link to this wiki page.
+
+### Usage
+> `!Commands`
+
+### Example
+> ```
+> !commands
+> ```
+> Expected bot reply: 
+> ```
+> SRCDiscordBot: Here is a link to the command reference: https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference.
+> ```
+> *Was that really necessary?*
+
