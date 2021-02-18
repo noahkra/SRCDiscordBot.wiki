@@ -56,7 +56,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 > ```
 > Expected bot reply:
 > ```
-> SRCDiscordBot: Successfully added nqs as an abbreviation for Quicksaves=No.
+> Successfully added nqs as an abbreviation for Quicksaves=No.
 > ```
 
 ### Notes
@@ -75,7 +75,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 > ```
 > Expected bot reply:
 > ```
-> SRCDiscordBot: Removed the nqs abbreviation.
+> Removed the nqs abbreviation.
 > ```
 
 
@@ -97,7 +97,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 > ```
 > Expected bot reply:
 > ```
-> SRCDiscordBot: Successfully added world record announcement for Celeste Any% in #Worldrecord-Announcements.
+> Successfully added world record announcement for Celeste Any% in #Worldrecord-Announcements.
 > ```
 > After this, the bot will continue to monitor new runs and when a new record shows up it'll announce it in `#Worldrecord-Announcements`. These announcements can be customized using the [`MessageStyle`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle) command.
 
@@ -114,7 +114,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 > ```
 > Expected bot reply:
 > ```
-> SRCDiscordBot: Removed world record announcements for Celeste Any%.
+> Removed world record announcements for Celeste Any%.
 > ```
 
 
@@ -135,7 +135,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 > ```
 > Expected bot reply: 
 > ```
-> SRCDiscordBot: Here is a link to the command reference: https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference.
+> Here is a link to the command reference: github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference.
 > ```
 > *Was that really necessary?*
 
