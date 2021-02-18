@@ -1,23 +1,23 @@
 ## Index
 * [Notes](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Notes)
-* [How To Interpret](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#How-To-Interpret)
+* [How To Interpret](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#How-To-Interpret)
 * ### Commands
-* [Abbrev](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev)
-* [AnnounceWR](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR)
-* [Commands](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Commands)
-* [Donate](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Donate)
-* [ExportSettings](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#ExportSettings)
-* [Help](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Help)
-* [Link](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Link)
-* [MeritRole](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MeritRole)
-* [MessageStyle](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle)
-* [Page](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Page)
-* [PB](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#PB)
-* [Prefix](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Prefix)
-* [Refresh](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Refresh)
-* [Variables](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Variables)
-* [WR](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#WR)
-* [Wiki](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Wiki)
+* [Abbrev](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev)
+* [AnnounceWR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR)
+* [Commands](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Commands)
+* [Donate](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Donate)
+* [ExportSettings](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#ExportSettings)
+* [Help](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Help)
+* [Link](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Link)
+* [MeritRole](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MeritRole)
+* [MessageStyle](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle)
+* [Page](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Page)
+* [PB](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#PB)
+* [Prefix](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Prefix)
+* [Refresh](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Refresh)
+* [Variables](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Variables)
+* [WR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#WR)
+* [Wiki](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Wiki)
 
 ## Notes
 The following notes apply to all commands:
@@ -25,7 +25,7 @@ The following notes apply to all commands:
 - Commands or their arguments are not case sensitive.
 - Games, levels, categories and variables that contain one or more whitespaces will need to have these replaced with underscores (`_`) for the command to work. e.g. `Any% Glitchless` would become `Any%_Glitchless`.
 - When a community is linked to a series, some commands will require a `<game*>` argument to specify which game in the series is meant. **This argument always needs to be provided first.**
-- All of the command examples on this page assume a `!` [prefix](github.com/noahkra/SRCDiscordBot/wiki/prefixes).
+- All of the command examples on this page assume a `!` [prefix](https://github.com/noahkra/SRCDiscordBot/wiki/prefixes).
 
 ## How To Interpret
 Commands are subdivided in subsections: a summary, syntax usage, examples and in some cases notes. Subcommands have their own sections with these subsections.
@@ -63,7 +63,7 @@ SRCDiscordBot: Successfully added nqs as an abbreviation for Quicksaves=No.
 - Abbreviations that are either bot (sub)commands or arguments, or game, category, level, or variable names are not allowed to be used as an abbreviations and will result in the bot returning an error.
 
 ## Abbrev remove
-The `Abbrev remove` command removes an abbreviation that was added using the [`Abbrev`](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev) command.
+The `Abbrev remove` command removes an abbreviation that was added using the [`Abbrev`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev) command.
 
 ### Usage
 `!abbrev remove <abbreviation>`
@@ -99,10 +99,10 @@ Expected bot reply:
 ```
 SRCDiscordBot: Successfully added world record announcement for Celeste Any% in #Worldrecord-Announcements.
 ```
-After this, the bot will continue to monitor new runs and when a new record shows up it'll announce it in `#Worldrecord-Announcements`. These announcements can be customized using the [`MessageStyle`](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle) command.
+After this, the bot will continue to monitor new runs and when a new record shows up it'll announce it in `#Worldrecord-Announcements`. These announcements can be customized using the [`MessageStyle`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle) command.
 
 ## AnnounceWR remove
-The `AnnounceWR remove` command removes an automatic world record announcement that was setup using the [AnnounceWR](github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR) command.
+The `AnnounceWR remove` command removes an automatic world record announcement that was setup using the [AnnounceWR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR) command.
 
 ### Usage
 `!announcewr remove <game*> <category> [level] [variables...]`
@@ -123,4 +123,3 @@ SRCDiscordBot: Removed world record announcements for Celeste Any%.
 
 
 
-## Commands
