@@ -1,7 +1,7 @@
 ## Index
 * [Notes](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Notes)
 * [How To Interpret](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#How-To-Interpret)
-* ### Commands
+### Commands
 * [Abbrev](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev)
 * [AnnounceWR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR)
 * [Commands](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Commands)
@@ -43,79 +43,79 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 ***
 # Commands
 
-## Abbrev
-The `Abbrev` command allows communities to create custom abbreviations for their games, levels, categories or variables. This abbreviation can be used in any command referencing these games, levels, categories or variables.
+#Abbrev
+> The `Abbrev` command allows communities to create custom abbreviations for their games, levels, categories or variables. This abbreviation can be used in any command referencing these games, levels, categories or variables.
 
 ### Usage
-`!abbrev <abbreviation> <game|category|level|variable=value>`
+> `!abbrev <abbreviation> <game|category|level|variable=value>`
 
 ### Example
-The following example abbreviates [Portal 2](https://www.speedrun.com/portal_2) variable `Quicksaves=No` to `nqs`.
-```
-!abbrev nqs Quicksaves=No
-```
-Expected bot reply:
-```
-SRCDiscordBot: Successfully added nqs as an abbreviation for Quicksaves=No.
-```
+> The following example abbreviates [Portal 2](https://www.speedrun.com/portal_2) variable `Quicksaves=No` to `nqs`.
+> ```
+> !abbrev nqs Quicksaves=No
+> ```
+> Expected bot reply:
+> ```
+> SRCDiscordBot: Successfully added nqs as an abbreviation for Quicksaves=No.
+> ```
 
 ### Notes
-- Abbreviations that are either bot (sub)commands or arguments, or game, category, level, or variable names are not allowed to be used as an abbreviations and will result in the bot returning an error.
+> - Abbreviations that are either bot (sub)commands or arguments, or game, category, level, or variable names are not allowed to be used as an abbreviations and will result in the bot returning an error.
 
 ## Abbrev remove
-The `Abbrev remove` command removes an abbreviation that was added using the [`Abbrev`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev) command.
+> The `Abbrev remove` command removes an abbreviation that was added using the [`Abbrev`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev) command.
 
 ### Usage
-`!abbrev remove <abbreviation>`
+> `!abbrev remove <abbreviation>`
 
 ### Example
-The following example removes the previous example's [Portal 2](https://www.speedrun.com/portal_2) abbreviation `nqs`.
-```
-!abbrev remove nqs
-```
-Expected bot reply:
-```
-SRCDiscordBot: Removed the nqs abbreviation.
-```
+> The following example removes the previous example's [Portal 2](https://www.speedrun.com/portal_2) abbreviation `nqs`.
+> ```
+> !abbrev remove nqs
+> ```
+> Expected bot reply:
+> ```
+> SRCDiscordBot: Removed the nqs abbreviation.
+> ```
 
 
 
-***
+> ***
 
 
 
 ## AnnounceWR
-The `AnnounceWR` command will allow communities to setup automatic world record announcements when a new world record has been verified.
+> The `AnnounceWR` command will allow communities to setup automatic world record announcements when a new world record has been verified.
 
 ### Usage
-`!announceWR <game*> <category> <#Discord Channel> [level] [variables...]`
+> `!announceWR <game*> <category> <#Discord Channel> [level] [variables...]`
 
 ### Example
-The following example sets up world record announcements for [Celeste](https://www.speedrun.com/celeste)'s `Any%` full-game category in the discord server's `#Worldrecord-Announcements` channel. For this example the server has the [Celeste&nbsp;game&nbsp;series](https://www.speedrun.com/celeste_series) linked, so `<game*>` needs to be specified.
-```
-!announcewr celeste any% #worldrecord-announcements
-```
-Expected bot reply:
-```
-SRCDiscordBot: Successfully added world record announcement for Celeste Any% in #Worldrecord-Announcements.
-```
-After this, the bot will continue to monitor new runs and when a new record shows up it'll announce it in `#Worldrecord-Announcements`. These announcements can be customized using the [`MessageStyle`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle) command.
+> The following example sets up world record announcements for [Celeste](https://www.speedrun.com/celeste)'s `Any%` full-game category in the discord server's `#Worldrecord-Announcements` channel. For this example the server has the [Celeste&nbsp;game&nbsp;series](https://www.speedrun.com/celeste_series) linked, so `<game*>` needs to be specified.
+> ```
+> !announcewr celeste any% #worldrecord-announcements
+> ```
+> Expected bot reply:
+> ```
+> SRCDiscordBot: Successfully added world record announcement for Celeste Any% in #Worldrecord-Announcements.
+> ```
+> After this, the bot will continue to monitor new runs and when a new record shows up it'll announce it in `#Worldrecord-Announcements`. These announcements can be customized using the [`MessageStyle`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle) command.
 
 ## AnnounceWR remove
-The `AnnounceWR remove` command removes an automatic world record announcement that was setup using the [AnnounceWR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR) command.
+> The `AnnounceWR remove` command removes an automatic world record announcement that was setup using the [AnnounceWR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR) command.
 
 ### Usage
-`!announcewr remove <game*> <category> [level] [variables...]`
+> `!announcewr remove <game*> <category> [level] [variables...]`
 
 ### Example
-The following example removes the previous example's world record announcement for [Celeste](https://www.speedrun.com/celeste)'s `Any%` full-game category. For this example the server has the [Celeste&nbsp;game&nbsp;series](https://www.speedrun.com/celeste_series) linked, so `<game*>` needs to be specified.
-```
-!announcewr remove celeste any%
-```
-Expected bot reply:
-```
-SRCDiscordBot: Removed world record announcements for Celeste Any%.
-```
+> The following example removes the previous example's world record announcement for [Celeste](https://www.speedrun.com/celeste)'s `Any%` full-game category. For this example the server has the [Celeste&nbsp;game&nbsp;series](https://www.speedrun.com/celeste_series) linked, so `<game*>` needs to be specified.
+> ```
+> !announcewr remove celeste any%
+> ```
+> Expected bot reply:
+> ```
+> SRCDiscordBot: Removed world record announcements for Celeste Any%.
+> ```
 
 
 
