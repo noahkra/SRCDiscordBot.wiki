@@ -54,10 +54,6 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 > ```
 > !abbrev nqs Quicksaves=No
 > ```
-> Expected bot reply:
-> ```
-> Successfully added nqs as an abbreviation for Quicksaves=No.
-> ```
 
 ### Notes
 > - Abbreviations that are either bot (sub)commands or arguments, or game, category, level, or variable names are not allowed to be used as an abbreviations and will result in the bot returning an error.
@@ -72,10 +68,6 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 > The following example removes the previous example's [Portal 2](https://www.speedrun.com/portal_2) abbreviation `nqs`.
 > ```
 > !abbrev remove nqs
-> ```
-> Expected bot reply:
-> ```
-> Removed the nqs abbreviation.
 > ```
 
 
@@ -95,10 +87,6 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 > ```
 > !announcewr celeste any% #worldrecord-announcements
 > ```
-> Expected bot reply:
-> ```
-> Successfully added world record announcement for Celeste Any% in #Worldrecord-Announcements.
-> ```
 > After this, the bot will continue to monitor new runs and when a new record shows up it'll announce it in `#Worldrecord-Announcements`. These announcements can be customized using the [`MessageStyle`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle) command.
 
 ## AnnounceWR remove
@@ -112,10 +100,6 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 > ```
 > !announcewr remove celeste any%
 > ```
-> Expected bot reply:
-> ```
-> Removed world record announcements for Celeste Any%.
-> ```
 
 
 
@@ -124,7 +108,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 
 
 # Commands
-> The `Commands` command, as confusing as it sounds, only posts a link to this wiki page.
+> The `Commands` command, as confusing as it sounds, just posts a link to this wiki page.
 
 ### Usage
 > `!Commands`
@@ -132,10 +116,6 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 ### Example
 > ```
 > !commands
-> ```
-> Expected bot reply: 
-> ```
-> Here is a link to the command reference: github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference.
 > ```
 > *Was that really necessary?*
 
