@@ -44,7 +44,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 # Commands
 
 # Abbrev
-> The `Abbrev` command allows communities to create custom abbreviations for their games, levels, categories or variables. This abbreviation can be used in any command referencing these games, levels, categories or variables.
+The `Abbrev` command allows communities to create custom abbreviations for their games, levels, categories or variables. This abbreviation can be used in any command referencing these games, levels, categories or variables.
 
 ### Usage
 > `!abbrev <abbreviation> <game|category|level|variable=value>`
@@ -59,7 +59,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 > - Abbreviations that are either bot (sub)commands or arguments, or game, category, level, or variable names are not allowed to be used as an abbreviations and will result in the bot returning an error.
 
 ## Abbrev remove
-> The `Abbrev remove` command removes an abbreviation that was added using the [`Abbrev`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev) command.
+The `Abbrev remove` command removes an abbreviation that was added using the [`Abbrev`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev) command.
 
 ### Usage
 > `!abbrev remove <abbreviation>`
@@ -77,7 +77,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 
 
 # AnnounceWR
-> The `AnnounceWR` command will allow communities to setup automatic world record announcements when a new world record has been verified.
+The `AnnounceWR` command will allow communities to setup automatic world record announcements when a new world record has been verified.
 
 ### Usage
 > `!announceWR <game*> <category> <#Discord Channel> [level] [variables...]`
@@ -90,7 +90,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 > After this, the bot will continue to monitor new runs and when a new record shows up it'll announce it in `#Worldrecord-Announcements`. These announcements can be customized using the [`MessageStyle`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle) command.
 
 ## AnnounceWR remove
-> The `AnnounceWR remove` command removes an automatic world record announcement that was setup using the [AnnounceWR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR) command.
+The `AnnounceWR remove` command removes an automatic world record announcement that was setup using the [AnnounceWR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR) command.
 
 ### Usage
 > `!announcewr remove <game*> <category> [level] [variables...]`
@@ -108,7 +108,7 @@ Commands are subdivided in subsections: a summary, syntax usage, examples and in
 
 
 # Commands
-> The `Commands` command, as confusing as it sounds, just posts a link to this wiki page.
+The `Commands` command, as confusing as it sounds, just posts a link to this wiki page.
 
 ### Usage
 > `!Commands`
