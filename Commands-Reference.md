@@ -1,121 +1,155 @@
-## Index
-* [Notes](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Notes)
-* [How To Interpret](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#How-To-Interpret)
-### Commands:
-* [Abbrev](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev)
-* [AnnounceWR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR)
-* [Commands](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Commands)
-* [Donate](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Donate)
-* [ExportSettings](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#ExportSettings)
-* [Help](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Help)
-* [Link](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Link)
-* [MeritRole](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MeritRole)
-* [MessageStyle](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle)
-* [Page](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Page)
-* [PB](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#PB)
-* [Prefix](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Prefix)
-* [Refresh](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Refresh)
-* [Variables](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Variables)
-* [WR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#WR)
-* [Wiki](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Wiki)
+# Index
+* [[Notes|Commands-Reference#Notes]]
+* [[How To Interpret|Commands-Reference#How-To-Interpret]]
+    * [[Quick Syntax Reference|Commands-Reference#Quick-Syntax-Reference]]
+* [[Commands|Commands-Reference#Commands]]
+    * [[Abbrev|Commands-Reference#Abbrev]]
+    * [[AnnounceWR|Commands-Reference#AnnounceWR]]
+    * [[Commands|Commands-Reference#Commands-1]]
+    * [[Donate|Commands-Reference#Donate]]
+    * [[ExportSettings|Commands-Reference#ExportSettings]]
+    * [[Help|Commands-Reference#Help]]
+    * [[Link|Commands-Reference#Link]]
+    * [[MeritRole|Commands-Reference#MeritRole]]
+    * [[MessageStyle|Commands-Reference#MessageStyle]]
+    * [[Page|Commands-Reference#Page]]
+    * [[PB|Commands-Reference#PB]]
+    * [[Prefix|Commands-Reference#Prefix]]
+    * [[Refresh|Commands-Reference#Refresh]]
+    * [[Variables|Commands-Reference#Variables]]
+    * [[WR|Commands-Reference#WR]]
+    * [[Wiki|Commands-Reference#Wiki]]
 
-## Notes
+# Notes
 The following notes apply to all commands:
 - At the moment argument order for commands doesn't matter, however this might change in a future version if it is found to be problematic.
 - Commands or their arguments are not case sensitive.
 - Games, levels, categories and variables that contain one or more whitespaces will need to have these replaced with underscores (`_`) for the command to work. e.g. `Any% Glitchless` would become `Any%_Glitchless`.
 - When a community is linked to a series, some commands will require a `<game*>` argument to specify which game in the series is meant. **This argument always needs to be provided first.**
-- All of the command examples on this page assume a `!` [prefix](https://github.com/noahkra/SRCDiscordBot/wiki/prefixes).
+- All of the command examples on this page assume a `!` [[prefix|prefixes]].
 
-## How To Interpret
-Commands are subdivided in subsections: a summary, syntax usage, examples and in some cases notes. Subcommands have their own sections with these subsections.
+# How To Interpret
+Commands are subdivided into sections: summary, usage, examples and (in some cases) notes. In case the command has a subcommand it will be listed under these with it's own sections.
 
-### Quick Syntax Reference
+## Quick Syntax Reference
+<ul>
+
 |Parameter type|Description|
 |:-------------|:----------|
 |No brackets or braces|Type this text as shown|
 |`<game*>`|A required parameter when a community has a series linked.|
-|`<parameter>`|A required parameter foro which you must supply an argument.|
-|`<parameter...>`|A list parameter, these can be repeated multiple times separated by spaces.|
+|`<parameter>`|A required parameter for which you must supply an argument.|
+|`<parameter...>`|A list parameter, allows for multiple arguments separated by spaces.|
 |`[parameter]`|An optional parameter, these don't have to be used.|
 |`parameter\|parameter` `<parameter\|parameter>` etc.|A parameter separated by a `\|` in combination with one of the previous types presents a choice , meaning they're the same as the normal parameter but you must choose one of the options specified|
+</ul>
 
-***
 # Commands
+## Abbrev
+<ul>
 
-# Abbrev
 The `Abbrev` command allows communities to create custom abbreviations for their games, levels, categories or variables. This abbreviation can be used in any command referencing these games, levels, categories or variables.
 
 ### Usage
-> `!abbrev <abbreviation> <game|category|level|variable=value>`
+<ul>
+
+`!abbrev <abbreviation> <game|category|level|variable=value>`
+</ul>
 
 ### Example
-> The following example abbreviates [Portal 2](https://www.speedrun.com/portal_2) variable `Quicksaves=No` to `nqs`.
+<ul>
+
+The following example abbreviates [Portal 2](https://www.speedrun.com/portal_2) variable `Quicksaves=No` to `nqs`.
 > ```
 > !abbrev nqs Quicksaves=No
 > ```
+</ul>
 
 ### Notes
-> - Abbreviations that are either bot (sub)commands or arguments, or game, category, level, or variable names are not allowed to be used as an abbreviations and will result in the bot returning an error.
+- Abbreviations that are either bot (sub)commands or arguments, or game, category, level, or variable names are not allowed to be used as an abbreviations and will result in the bot returning an error.
+</ul></ul>
 
 ## Abbrev remove
-The `Abbrev remove` command removes an abbreviation that was added using the [`Abbrev`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#Abbrev) command.
+<ul>
+
+The `Abbrev remove` command removes an abbreviation that was added using the `Abbrev` command.
 
 ### Usage
-> `!abbrev remove <abbreviation>`
+<ul>
+
+`!abbrev remove <abbreviation>`
+</ul>
 
 ### Example
-> The following example removes the previous example's [Portal 2](https://www.speedrun.com/portal_2) abbreviation `nqs`.
+<ul>
+
+The following example removes the previous example's [Portal 2](https://www.speedrun.com/portal_2) abbreviation `nqs`.
 > ```
 > !abbrev remove nqs
 > ```
+</ul></ul>
 
-
-
+&nbsp;
 ***
 
+## AnnounceWR
+<ul>
 
-
-# AnnounceWR
 The `AnnounceWR` command will allow communities to setup automatic world record announcements when a new world record has been verified.
 
-### Usage
-> `!announceWR <game*> <category> <#Discord Channel> [level] [variables...]`
+#### Usage
+<ul>
 
-### Example
-> The following example sets up world record announcements for [Celeste](https://www.speedrun.com/celeste)'s `Any%` full-game category in the discord server's `#Worldrecord-Announcements` channel. For this example the server has the [Celeste&nbsp;game&nbsp;series](https://www.speedrun.com/celeste_series) linked, so `<game*>` needs to be specified.
+> `!announceWR <game*> <category> <#Discord Channel> [level] [variables...]`
+</ul>
+
+#### Example
+<ul>
+
+The following example sets up world record announcements for [Celeste](https://www.speedrun.com/celeste)'s `Any%` full-game category in the discord server's `#Worldrecord-Announcements` channel. For this example the server has the [Celeste&nbsp;game&nbsp;series](https://www.speedrun.com/celeste_series) linked, so `<game*>` needs to be specified.
 > ```
 > !announcewr celeste any% #worldrecord-announcements
 > ```
-> After this, the bot will continue to monitor new runs and when a new record shows up it'll announce it in `#Worldrecord-Announcements`. These announcements can be customized using the [`MessageStyle`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle) command.
+After this, the bot will continue to monitor new runs and when a new record shows up it'll announce it in `#Worldrecord-Announcements`. These announcements can be customized using the [`MessageStyle`](/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle) command.
+</ul></ul>
 
 ## AnnounceWR remove
-The `AnnounceWR remove` command removes an automatic world record announcement that was setup using the [AnnounceWR](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#AnnounceWR) command.
+<ul>
 
-### Usage
-> `!announcewr remove <game*> <category> [level] [variables...]`
+The `AnnounceWR remove` command removes an automatic world record announcement that was setup using the `AnnounceWR` command.
 
-### Example
+#### Usage
+<ul>
+
+`!announcewr remove <game*> <category> [level] [variables...]`
+</ul>
+
+#### Example
 > The following example removes the previous example's world record announcement for [Celeste](https://www.speedrun.com/celeste)'s `Any%` full-game category. For this example the server has the [Celeste&nbsp;game&nbsp;series](https://www.speedrun.com/celeste_series) linked, so `<game*>` needs to be specified.
 > ```
 > !announcewr remove celeste any%
 > ```
+</ul></ul>
 
-
-
+&nbsp;
 ***
 
+## Commands
+<ul>
 
-
-# Commands
 The `Commands` command, as confusing as it sounds, just posts a link to this wiki page.
 
-### Usage
-> `!Commands`
+#### Usage
+<ul>
 
-### Example
+`!Commands`
+</ul>
+
+#### Example
+<ul>
+
 > ```
 > !commands
 > ```
-> *Was that really necessary?*
-
+*Was that really necessary?*
+</ul>
