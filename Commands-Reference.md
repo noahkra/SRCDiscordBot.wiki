@@ -125,7 +125,9 @@ The `AnnounceWR remove` command removes an automatic world record announcement t
 </ul>
 
 #### Example
-> The following example removes the previous example's world record announcement for [Celeste](https://www.speedrun.com/celeste)'s `Any%` full-game category. For this example the server has the [Celeste&nbsp;game&nbsp;series](https://www.speedrun.com/celeste_series) linked, so `<game*>` needs to be specified.
+<ul>
+
+The following example removes the previous example's world record announcement for [Celeste](https://www.speedrun.com/celeste)'s `Any%` full-game category. For this example the server has the [Celeste&nbsp;game&nbsp;series](https://www.speedrun.com/celeste_series) linked, so `<game*>` needs to be specified.
 > ```
 > !announcewr remove celeste any%
 > ```
