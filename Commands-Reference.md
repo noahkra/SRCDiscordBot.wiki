@@ -168,7 +168,7 @@ The `Donate` command posts a link so you can support the bot and it's creator.
 ## ExportSettings 🅰️
 <ul>
 
-Using `ExportSettings` a user with `Administrator` or `Manage Server` permissions can request the server's Community Settings file for safe keeping or for use as a template for other servers. This settings file has all of the server's custom settings stored and can be imported again later using [`ImportSettings`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#ImportSettings). For a syntax reference visit the wiki's [[Community Settings|Community-Settings#Settings-Syntax]] page
+Using the `ExportSettings` command returns the server's Community Settings file for safe keeping or for use as a template for other servers. This settings file has all of the server's custom settings stored and can be imported again later using [`ImportSettings`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#ImportSettings). For a syntax reference visit the wiki's [[Community Settings|Community-Settings#Settings-Syntax]] page
 
 ### Usage
 <ul>
@@ -196,7 +196,7 @@ The `Help` command posts a link to the [[Getting Started|Getting-Started]] wiki 
 ## ImportSettings 🅰️
 <ul>
 
-Using `ImportSettings` a user with `Administrator` or `Manage Server` permissions can upload a Community Settings file. Uploading this file sets up all of the server's custom settings according to the variables in the file. This file can be obtained from the [`ExportSettings`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#ExportSettings) command or can be made manually, however it is recommended to set up the community settings using the commands. For a syntax reference visit the wiki's [[Community Settings|Community-Settings#Settings-Syntax]] page.
+Using the `ImportSettings` command a Community Settings file can be uploaded. Uploading this file sets up all of the server's custom settings according to the variables in the file. This file can be obtained from the [`ExportSettings`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#ExportSettings) command or can be made manually, however it is recommended to set up the community settings using the commands. For a syntax reference visit the wiki's [[Community Settings|Community-Settings#Settings-Syntax]] page.
 
 ### Usage
 <ul>
@@ -210,7 +210,7 @@ Using `ImportSettings` a user with `Administrator` or `Manage Server` permission
 ## Link 🅰️
 <ul>
 
-Using the `Link game` or `Link series` command an SRC game or series can be linked to the community by a user with `Administrator` or `Manage Server` permissions. Commands that query SRC leaderboard times etc. will use the linked (or in case of a `series`, specified) SRC game to do so. 
+Using the `Link game` or `Link series` command an SRC game or series can be linked to the community. Commands that query SRC leaderboard times etc. will use the linked (or in case of a `series`, specified) SRC game to do so. 
 
 For both commands abbreviations need to be used, as search the SRC database more accurately. A game or series's abbreviation can be found in the leaderboards url and in some cases is just the full game name. For example: [Minecraft:&nbsp;Java&nbsp;Edition](https://www.speedrun.com/mc) has ``speedrun.com/mc`` as it's url, so it's abbreviation is `mc`.
 </ul>
@@ -257,17 +257,17 @@ The following example links the [Meat&nbsp;Boy&nbsp;series](https://www.speedrun
 &nbsp;
 ***
 
-## MeritRole
+## MeritRole 🅰️
 <ul>
 
-Users with the `Administrator` or `Manage Server` permissions can set up automatic Discord role assignment based on leaderboard times using the `MeritRole` command. 
+Communities can set up automatic Discord role assignment based on leaderboard times using the `MeritRole` command.
 
 When an SRC user with a linked Discord account gets a new verified personal best, the bot will check if this personal best meets the requirements of any of the set up merit roles. If it does the bot automatically assigns the role to the user and removes the roles corresponding to slower times<sup>1</sup>.
 
 ### Usage
 <ul>
 
-`!meritRole <game*> <category> <@discordRole> <hh:mm:ss.ms> IGT|RTA`
+`!meritRole <game*> <category> <@discordRoleMention> <hh:mm:ss.ms> IGT|RTA`
 </ul>
 
 ### Example
@@ -288,8 +288,26 @@ The following example sets up a merit role called `Flatbed Truck` for [Clustertr
 
 </ul>
 
-### MeritRole remove
+### MeritRole remove 🅰️
+<ul>
 
+Removes the merit role set up using the `MeritRole` command above.
+
+### Usage
+<ul>
+
+`!meritRole remove <game*> <category> <@discordRoleMention>`
+</ul>
+
+### Example
+<ul>
+
+The following example removes the previous example's merit role called `Flatbed Truck` for [Clustertruck](https://www.speedrun.com/clustertruck)'s `NoUtility` category.
+
+*The Discord role in the example was placed in brackets&nbsp;`[]` to simulate it being mentioned, don't actually put them in your command.*
+> ```
+> !meritRole remove NoUtility [@Flatbed Truck]
+</ul></ul>
 
 &nbsp;
 ***
