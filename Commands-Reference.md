@@ -9,6 +9,7 @@
     * [[Donate|Commands-Reference#Donate]]
     * [[ExportSettings|Commands-Reference#ExportSettings]]
     * [[Help|Commands-Reference#Help]]
+    * [[ImportSettings|Commands-Reference#ImportSettings]]
     * [[Link|Commands-Reference#Link]]
     * [[MeritRole|Commands-Reference#MeritRole]]
     * [[MessageStyle|Commands-Reference#MessageStyle]]
@@ -29,7 +30,7 @@ The following notes apply to all commands:
 - All of the command examples on this page assume a `!` [[prefix|prefixes]].
 
 # How To Interpret
-Commands are subdivided into sections: summary, usage, examples and (in some cases) notes. In case the command has a subcommand it will be listed under these with it's own sections.
+Commands are subdivided into sections: summary, usage, examples and (in some cases) notes. Examples are not included for commands without parameters, since figuring out how to use those shouldn't be too hard. In case the command has a subcommand it will be listed under these with it's own sections.
 
 ## Quick Syntax Reference
 <ul>
@@ -62,7 +63,6 @@ The `Abbrev` command allows communities to create custom abbreviations for their
 The following example abbreviates [Portal 2](https://www.speedrun.com/portal_2) variable `Quicksaves=No` to `nqs`.
 > ```
 > !abbrev nqs Quicksaves=No
-> ```
 </ul>
 
 ### Notes
@@ -72,7 +72,7 @@ The following example abbreviates [Portal 2](https://www.speedrun.com/portal_2) 
 ## Abbrev remove
 <ul>
 
-The `Abbrev remove` command removes an abbreviation that was added using the `Abbrev` command.
+The `Abbrev remove` command removes an abbreviation that was added using the `Abbrev` command above.
 
 ### Usage
 <ul>
@@ -97,40 +97,38 @@ The following example removes the previous example's [Portal 2](https://www.spee
 
 The `AnnounceWR` command will allow communities to setup automatic world record announcements when a new world record has been verified.
 
-#### Usage
+### Usage
 <ul>
 
 > `!announceWR <game*> <category> <#Discord Channel> [level] [variables...]`
 </ul>
 
-#### Example
+### Example
 <ul>
 
 The following example sets up world record announcements for [Celeste](https://www.speedrun.com/celeste)'s `Any%` full-game category in the discord server's `#Worldrecord-Announcements` channel. For this example the server has the [Celeste&nbsp;game&nbsp;series](https://www.speedrun.com/celeste_series) linked, so `<game*>` needs to be specified.
 > ```
 > !announcewr celeste any% #worldrecord-announcements
-> ```
 After this, the bot will continue to monitor new runs and when a new record shows up it'll announce it in `#Worldrecord-Announcements`. These announcements can be customized using the [`MessageStyle`](/noahkra/SRCDiscordBot/wiki/Commands-Reference#MessageStyle) command.
 </ul></ul>
 
 ## AnnounceWR remove
 <ul>
 
-The `AnnounceWR remove` command removes an automatic world record announcement that was setup using the `AnnounceWR` command.
+The `AnnounceWR remove` command removes an automatic world record announcement that was setup using the `AnnounceWR` command above.
 
-#### Usage
+### Usage
 <ul>
 
 `!announcewr remove <game*> <category> [level] [variables...]`
 </ul>
 
-#### Example
+### Example
 <ul>
 
 The following example removes the previous example's world record announcement for [Celeste](https://www.speedrun.com/celeste)'s `Any%` full-game category. For this example the server has the [Celeste&nbsp;game&nbsp;series](https://www.speedrun.com/celeste_series) linked, so `<game*>` needs to be specified.
 > ```
 > !announcewr remove celeste any%
-> ```
 </ul></ul>
 
 &nbsp;
@@ -141,17 +139,36 @@ The following example removes the previous example's world record announcement f
 
 The `Commands` command, as confusing as it sounds, just posts a link to this wiki page.
 
-#### Usage
+### Usage
 <ul>
 
-`!Commands`
-</ul>
+`!commands`
+</ul></ul>
 
-#### Example
+&nbsp;
+***
+
+## Donate
 <ul>
 
-> ```
-> !commands
-> ```
-*Was that really necessary?*
-</ul>
+The `Donate` command posts a link so you can support the bot and it's creator.
+
+### Usage
+<ul>
+
+`!donate`
+</ul></ul>
+
+&nbsp;
+***
+
+## ExportSettings
+<ul>
+
+Using `ExportSettings` a user with `Administrator` or `Manage Server` permissions can request the server's settings file for safe keeping or for use as a template for other servers. This settings file has all of the server's custom settings stored and can be imported again later using [`ImportSettings`](https://github.com/noahkra/SRCDiscordBot/wiki/Commands-Reference#ImportSettings). 
+
+### Usage
+<ul>
+
+`!donate`
+</ul></ul>
