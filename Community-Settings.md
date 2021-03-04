@@ -1,3 +1,3 @@
 # Settings Syntax
 
-# Prefixes
+# Command Prefixes
